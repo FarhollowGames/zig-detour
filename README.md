@@ -1,7 +1,7 @@
 # zig-detour
 
 Ported from recastnavigation 1.6.0 (`9f4ce64`): Detour, DetourCrowd and
-DetourTileCache · Zig 0.17.0 · [status](STATUS.md)
+DetourTileCache · Zig 0.17.1 · [status](STATUS.md)
 
 This port is not affiliated with or reviewed by the original authors. Its
 code was written with AI assistance for Farhollow Games, and is only machine
@@ -36,10 +36,10 @@ dependencies beyond the standard library. The original is listed under
 ## Install
 
 ```sh
-zig fetch --save git+https://github.com/farhollowgames/zig-detour#v0.1.0
+zig fetch --save git+https://github.com/farhollowgames/zig-detour#v0.2.2
 ```
 
-`v0.1.0` is the latest release. The package needs Zig 0.17.0.
+`v0.2.2` is the latest release. The package needs Zig 0.17.1.
 
 In `build.zig`:
 
